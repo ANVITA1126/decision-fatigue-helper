@@ -1,0 +1,14 @@
+body {
+  font-family: Arial;
+  padding: 50px;
+}
+
+select, button {
+  padding: 8px;
+  font-size: 16px;
+}
+
+#result {
+  margin-top: 20px;
+  font-weight: bold;
+}
